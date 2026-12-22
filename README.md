@@ -16,7 +16,7 @@
 </p>
 
 ### CE Student • Software Developer
-*Building scalable backend applications and continuously learning new technologies.*
+*Building scalable softwares and continuously learning new technologies.*
 
 </div>
 
