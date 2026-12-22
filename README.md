@@ -30,38 +30,20 @@
   
   <img src="./programmer mario.gif" align="right" width="500"/>
   
-  <p data-importer="text" align="left">I'm Mehrdad,<br>a Computer Engineering student passionate about backend development, DevOps, and AI.<br><br>Currently focusing on:<br><br>- Backend Development<br>- System Design<br>- Linux<br>- Data Structures & Algorithms<br>- Machine Learning<br><br>🧑‍💻 I'm always learning new technologies<br>🐼 I love pandas :)</p>
+  <p data-importer="text" align="left">I'm Mehrdad,<br>a Computer Engineering student passionate about web development, DevOps, and software engineering.<br><br>Currently focusing on:<br><br>- Backend Development<br>- System Design<br>- Linux<br>- Data Structures & Algorithms<br>🧑‍💻 I'm always learning new technologies<br>🐼 I love pandas :)</p>
   
 </div>
 
 ## 🔭 I'm currently working on
 
-* Backend applications with Django
+* Web applications
 * RESTful APIs
 * Personal software engineering projects
 
 ## 🌱 I'm currently learning
 
 * System Design
-* Docker
-* PostgreSQL
-* Machine Learning
-* Cloud Computing
-
-## 👯 I'm looking to collaborate on
-
-* Open Source Projects
-* Python Libraries
-* Django Applications
-* AI Projects
-
-## 💬 Ask me about
-
-* Python
-* Django
-* Linux
-* REST APIs
-* Data Structures & Algorithms
+* Software Architecture
 
 <p align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5FF,50:7B2FF7,100:FF00FF&height=2"/>
