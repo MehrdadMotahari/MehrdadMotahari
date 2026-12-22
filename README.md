@@ -30,7 +30,7 @@
   
   <img src="./programmer mario.gif" align="right" width="500"/>
   
-  <p data-importer="text" align="left">I'm Mehrdad,<br>a Computer Engineering student passionate about web development, DevOps, and software engineering.<br><br>Currently focusing on:<br><br>- Backend Development<br>- System Design<br>- Linux<br>- Data Structures & Algorithms<br>🧑‍💻 I'm always learning new technologies<br>🐼 I love pandas :)</p>
+  <p data-importer="text" align="left">I'm Mehrdad,<br>a Computer Engineering student passionate about web development, DevOps, and software engineering.<br><br>Currently focusing on:<br><br>- Backend Development<br>- System Design<br>- Linux<br>- Data Structures & Algorithms<br><br>🧑‍💻 I'm always learning new technologies<br>🐼 I love pandas :)</p>
   
 </div>
 
@@ -53,7 +53,7 @@
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,java,cpp,js,html,css,linux,git,github,docker,postgres,mysql,vscode,bash"/>
+<img src="https://skillicons.dev/icons?i=python,django,cs,dotnet,java,flutter,unity,js,html,css,linux,git,github,docker,postgres"/>
 
 </p>
 
